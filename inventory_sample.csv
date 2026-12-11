@@ -1,0 +1,361 @@
+date,product,category,opening_stock,received,sold,unit_cost,reorder_level
+2026-10-01,Orange Juice,Juices,69,30,26,42,25
+2026-10-01,Pomegranate Juice,Juices,88,30,20,58,18
+2026-10-01,Sugarcane Juice,Juices,68,20,21,30,35
+2026-10-01,Watermelon Juice,Juices,62,0,13,28,22
+2026-10-01,Almond Milk,Dairy Alternatives,115,50,14,65,14
+2026-10-01,Cold Coffee,Beverages,137,0,17,48,20
+2026-10-01,Protein Shake,Fitness,93,50,6,72,16
+2026-10-01,Lemon Mint,Juices,147,50,26,24,30
+2026-10-02,Orange Juice,Juices,124,0,24,42,25
+2026-10-02,Pomegranate Juice,Juices,88,50,18,58,18
+2026-10-02,Sugarcane Juice,Juices,141,0,25,30,35
+2026-10-02,Watermelon Juice,Juices,122,0,17,28,22
+2026-10-02,Almond Milk,Dairy Alternatives,134,0,14,65,14
+2026-10-02,Cold Coffee,Beverages,109,30,21,48,20
+2026-10-02,Protein Shake,Fitness,108,0,14,72,16
+2026-10-02,Lemon Mint,Juices,48,30,19,24,30
+2026-10-03,Orange Juice,Juices,61,30,24,42,25
+2026-10-03,Pomegranate Juice,Juices,113,20,13,58,18
+2026-10-03,Sugarcane Juice,Juices,143,0,22,30,35
+2026-10-03,Watermelon Juice,Juices,90,20,15,28,22
+2026-10-03,Almond Milk,Dairy Alternatives,54,0,15,65,14
+2026-10-03,Cold Coffee,Beverages,109,50,18,48,20
+2026-10-03,Protein Shake,Fitness,81,20,11,72,16
+2026-10-03,Lemon Mint,Juices,48,30,22,24,30
+2026-10-04,Orange Juice,Juices,102,20,19,42,25
+2026-10-04,Pomegranate Juice,Juices,37,20,19,58,18
+2026-10-04,Sugarcane Juice,Juices,103,30,20,30,35
+2026-10-04,Watermelon Juice,Juices,73,20,10,28,22
+2026-10-04,Almond Milk,Dairy Alternatives,49,50,10,65,14
+2026-10-04,Cold Coffee,Beverages,82,0,10,48,20
+2026-10-04,Protein Shake,Fitness,70,0,12,72,16
+2026-10-04,Lemon Mint,Juices,112,20,19,24,30
+2026-10-05,Orange Juice,Juices,119,0,23,42,25
+2026-10-05,Pomegranate Juice,Juices,45,0,13,58,18
+2026-10-05,Sugarcane Juice,Juices,137,30,23,30,35
+2026-10-05,Watermelon Juice,Juices,68,0,13,28,22
+2026-10-05,Almond Milk,Dairy Alternatives,82,0,10,65,14
+2026-10-05,Cold Coffee,Beverages,61,30,15,48,20
+2026-10-05,Protein Shake,Fitness,90,30,18,72,16
+2026-10-05,Lemon Mint,Juices,128,30,20,24,30
+2026-10-06,Orange Juice,Juices,133,0,16,42,25
+2026-10-06,Pomegranate Juice,Juices,75,0,17,58,18
+2026-10-06,Sugarcane Juice,Juices,71,30,24,30,35
+2026-10-06,Watermelon Juice,Juices,110,20,21,28,22
+2026-10-06,Almond Milk,Dairy Alternatives,100,30,10,65,14
+2026-10-06,Cold Coffee,Beverages,144,50,18,48,20
+2026-10-06,Protein Shake,Fitness,107,0,9,72,16
+2026-10-06,Lemon Mint,Juices,60,50,23,24,30
+2026-10-07,Orange Juice,Juices,55,30,19,42,25
+2026-10-07,Pomegranate Juice,Juices,145,0,17,58,18
+2026-10-07,Sugarcane Juice,Juices,68,50,23,30,35
+2026-10-07,Watermelon Juice,Juices,105,30,23,28,22
+2026-10-07,Almond Milk,Dairy Alternatives,40,30,1,65,14
+2026-10-07,Cold Coffee,Beverages,37,0,16,48,20
+2026-10-07,Protein Shake,Fitness,65,20,19,72,16
+2026-10-07,Lemon Mint,Juices,147,30,19,24,30
+2026-10-08,Orange Juice,Juices,115,20,19,42,25
+2026-10-08,Pomegranate Juice,Juices,70,30,13,58,18
+2026-10-08,Sugarcane Juice,Juices,126,20,21,30,35
+2026-10-08,Watermelon Juice,Juices,68,0,17,28,22
+2026-10-08,Almond Milk,Dairy Alternatives,127,20,7,65,14
+2026-10-08,Cold Coffee,Beverages,115,0,16,48,20
+2026-10-08,Protein Shake,Fitness,83,50,15,72,16
+2026-10-08,Lemon Mint,Juices,75,30,27,24,30
+2026-10-09,Orange Juice,Juices,114,30,13,42,25
+2026-10-09,Pomegranate Juice,Juices,110,20,8,58,18
+2026-10-09,Sugarcane Juice,Juices,39,50,25,30,35
+2026-10-09,Watermelon Juice,Juices,78,30,15,28,22
+2026-10-09,Almond Milk,Dairy Alternatives,65,0,7,65,14
+2026-10-09,Cold Coffee,Beverages,41,20,12,48,20
+2026-10-09,Protein Shake,Fitness,104,30,15,72,16
+2026-10-09,Lemon Mint,Juices,58,20,24,24,30
+2026-10-10,Orange Juice,Juices,96,0,22,42,25
+2026-10-10,Pomegranate Juice,Juices,99,0,7,58,18
+2026-10-10,Sugarcane Juice,Juices,139,0,22,30,35
+2026-10-10,Watermelon Juice,Juices,76,0,16,28,22
+2026-10-10,Almond Milk,Dairy Alternatives,83,50,10,65,14
+2026-10-10,Cold Coffee,Beverages,117,20,12,48,20
+2026-10-10,Protein Shake,Fitness,120,50,7,72,16
+2026-10-10,Lemon Mint,Juices,86,0,25,24,30
+2026-10-11,Orange Juice,Juices,52,0,16,42,25
+2026-10-11,Pomegranate Juice,Juices,81,0,10,58,18
+2026-10-11,Sugarcane Juice,Juices,73,0,27,30,35
+2026-10-11,Watermelon Juice,Juices,106,0,19,28,22
+2026-10-11,Almond Milk,Dairy Alternatives,69,0,10,65,14
+2026-10-11,Cold Coffee,Beverages,103,50,12,48,20
+2026-10-11,Protein Shake,Fitness,67,50,14,72,16
+2026-10-11,Lemon Mint,Juices,125,20,26,24,30
+2026-10-12,Orange Juice,Juices,138,30,14,42,25
+2026-10-12,Pomegranate Juice,Juices,140,30,14,58,18
+2026-10-12,Sugarcane Juice,Juices,49,0,27,30,35
+2026-10-12,Watermelon Juice,Juices,78,0,17,28,22
+2026-10-12,Almond Milk,Dairy Alternatives,74,0,7,65,14
+2026-10-12,Cold Coffee,Beverages,92,50,13,48,20
+2026-10-12,Protein Shake,Fitness,58,20,8,72,16
+2026-10-12,Lemon Mint,Juices,107,30,28,24,30
+2026-10-13,Orange Juice,Juices,64,0,13,42,25
+2026-10-13,Pomegranate Juice,Juices,124,20,14,58,18
+2026-10-13,Sugarcane Juice,Juices,48,0,26,30,35
+2026-10-13,Watermelon Juice,Juices,51,20,19,28,22
+2026-10-13,Almond Milk,Dairy Alternatives,144,0,2,65,14
+2026-10-13,Cold Coffee,Beverages,146,0,12,48,20
+2026-10-13,Protein Shake,Fitness,76,0,16,72,16
+2026-10-13,Lemon Mint,Juices,136,20,23,24,30
+2026-10-14,Orange Juice,Juices,143,0,14,42,25
+2026-10-14,Pomegranate Juice,Juices,47,0,13,58,18
+2026-10-14,Sugarcane Juice,Juices,109,0,22,30,35
+2026-10-14,Watermelon Juice,Juices,107,50,17,28,22
+2026-10-14,Almond Milk,Dairy Alternatives,106,0,7,65,14
+2026-10-14,Cold Coffee,Beverages,52,50,10,48,20
+2026-10-14,Protein Shake,Fitness,64,0,12,72,16
+2026-10-14,Lemon Mint,Juices,106,0,23,24,30
+2026-10-15,Orange Juice,Juices,111,0,13,42,25
+2026-10-15,Pomegranate Juice,Juices,106,0,11,58,18
+2026-10-15,Sugarcane Juice,Juices,109,50,22,30,35
+2026-10-15,Watermelon Juice,Juices,95,0,15,28,22
+2026-10-15,Almond Milk,Dairy Alternatives,107,0,18,65,14
+2026-10-15,Cold Coffee,Beverages,140,50,17,48,20
+2026-10-15,Protein Shake,Fitness,38,0,11,72,16
+2026-10-15,Lemon Mint,Juices,134,0,20,24,30
+2026-10-16,Orange Juice,Juices,36,30,14,42,25
+2026-10-16,Pomegranate Juice,Juices,61,0,12,58,18
+2026-10-16,Sugarcane Juice,Juices,142,20,26,30,35
+2026-10-16,Watermelon Juice,Juices,63,0,16,28,22
+2026-10-16,Almond Milk,Dairy Alternatives,46,50,8,65,14
+2026-10-16,Cold Coffee,Beverages,133,0,16,48,20
+2026-10-16,Protein Shake,Fitness,58,20,13,72,16
+2026-10-16,Lemon Mint,Juices,56,50,26,24,30
+2026-10-17,Orange Juice,Juices,37,0,16,42,25
+2026-10-17,Pomegranate Juice,Juices,73,20,14,58,18
+2026-10-17,Sugarcane Juice,Juices,118,20,21,30,35
+2026-10-17,Watermelon Juice,Juices,58,20,18,28,22
+2026-10-17,Almond Milk,Dairy Alternatives,91,0,16,65,14
+2026-10-17,Cold Coffee,Beverages,137,20,14,48,20
+2026-10-17,Protein Shake,Fitness,78,0,15,72,16
+2026-10-17,Lemon Mint,Juices,95,0,21,24,30
+2026-10-18,Orange Juice,Juices,119,20,21,42,25
+2026-10-18,Pomegranate Juice,Juices,45,30,10,58,18
+2026-10-18,Sugarcane Juice,Juices,104,50,25,30,35
+2026-10-18,Watermelon Juice,Juices,86,50,18,28,22
+2026-10-18,Almond Milk,Dairy Alternatives,85,0,8,65,14
+2026-10-18,Cold Coffee,Beverages,143,0,15,48,20
+2026-10-18,Protein Shake,Fitness,126,0,4,72,16
+2026-10-18,Lemon Mint,Juices,95,0,26,24,30
+2026-10-19,Orange Juice,Juices,101,30,12,42,25
+2026-10-19,Pomegranate Juice,Juices,112,0,8,58,18
+2026-10-19,Sugarcane Juice,Juices,62,30,22,30,35
+2026-10-19,Watermelon Juice,Juices,108,20,17,28,22
+2026-10-19,Almond Milk,Dairy Alternatives,129,20,13,65,14
+2026-10-19,Cold Coffee,Beverages,149,50,14,48,20
+2026-10-19,Protein Shake,Fitness,140,30,15,72,16
+2026-10-19,Lemon Mint,Juices,124,0,23,24,30
+2026-10-20,Orange Juice,Juices,125,0,19,42,25
+2026-10-20,Pomegranate Juice,Juices,112,20,15,58,18
+2026-10-20,Sugarcane Juice,Juices,131,50,29,30,35
+2026-10-20,Watermelon Juice,Juices,115,30,19,28,22
+2026-10-20,Almond Milk,Dairy Alternatives,49,50,6,65,14
+2026-10-20,Cold Coffee,Beverages,87,0,21,48,20
+2026-10-20,Protein Shake,Fitness,135,30,17,72,16
+2026-10-20,Lemon Mint,Juices,101,30,24,24,30
+2026-10-21,Orange Juice,Juices,90,0,17,42,25
+2026-10-21,Pomegranate Juice,Juices,55,0,11,58,18
+2026-10-21,Sugarcane Juice,Juices,101,30,28,30,35
+2026-10-21,Watermelon Juice,Juices,98,0,18,28,22
+2026-10-21,Almond Milk,Dairy Alternatives,121,0,15,65,14
+2026-10-21,Cold Coffee,Beverages,110,30,10,48,20
+2026-10-21,Protein Shake,Fitness,134,30,15,72,16
+2026-10-21,Lemon Mint,Juices,80,50,25,24,30
+2026-10-22,Orange Juice,Juices,107,0,18,42,25
+2026-10-22,Pomegranate Juice,Juices,74,0,15,58,18
+2026-10-22,Sugarcane Juice,Juices,54,0,23,30,35
+2026-10-22,Watermelon Juice,Juices,80,0,17,28,22
+2026-10-22,Almond Milk,Dairy Alternatives,131,30,20,65,14
+2026-10-22,Cold Coffee,Beverages,143,20,10,48,20
+2026-10-22,Protein Shake,Fitness,80,0,9,72,16
+2026-10-22,Lemon Mint,Juices,70,50,24,24,30
+2026-10-23,Orange Juice,Juices,111,0,22,42,25
+2026-10-23,Pomegranate Juice,Juices,60,0,19,58,18
+2026-10-23,Sugarcane Juice,Juices,86,0,28,30,35
+2026-10-23,Watermelon Juice,Juices,45,0,15,28,22
+2026-10-23,Almond Milk,Dairy Alternatives,74,0,11,65,14
+2026-10-23,Cold Coffee,Beverages,124,50,19,48,20
+2026-10-23,Protein Shake,Fitness,97,30,19,72,16
+2026-10-23,Lemon Mint,Juices,141,30,23,24,30
+2026-10-24,Orange Juice,Juices,46,20,16,42,25
+2026-10-24,Pomegranate Juice,Juices,90,0,13,58,18
+2026-10-24,Sugarcane Juice,Juices,130,50,25,30,35
+2026-10-24,Watermelon Juice,Juices,144,20,15,28,22
+2026-10-24,Almond Milk,Dairy Alternatives,63,30,14,65,14
+2026-10-24,Cold Coffee,Beverages,129,20,13,48,20
+2026-10-24,Protein Shake,Fitness,83,0,17,72,16
+2026-10-24,Lemon Mint,Juices,109,0,20,24,30
+2026-10-25,Orange Juice,Juices,136,20,16,42,25
+2026-10-25,Pomegranate Juice,Juices,39,50,16,58,18
+2026-10-25,Sugarcane Juice,Juices,44,20,24,30,35
+2026-10-25,Watermelon Juice,Juices,108,30,16,28,22
+2026-10-25,Almond Milk,Dairy Alternatives,50,50,10,65,14
+2026-10-25,Cold Coffee,Beverages,39,0,15,48,20
+2026-10-25,Protein Shake,Fitness,91,0,4,72,16
+2026-10-25,Lemon Mint,Juices,35,20,20,24,30
+2026-10-26,Orange Juice,Juices,100,50,17,42,25
+2026-10-26,Pomegranate Juice,Juices,38,50,16,58,18
+2026-10-26,Sugarcane Juice,Juices,52,0,23,30,35
+2026-10-26,Watermelon Juice,Juices,139,20,22,28,22
+2026-10-26,Almond Milk,Dairy Alternatives,106,0,15,65,14
+2026-10-26,Cold Coffee,Beverages,100,0,18,48,20
+2026-10-26,Protein Shake,Fitness,46,0,15,72,16
+2026-10-26,Lemon Mint,Juices,136,0,29,24,30
+2026-10-27,Orange Juice,Juices,63,0,24,42,25
+2026-10-27,Pomegranate Juice,Juices,130,20,17,58,18
+2026-10-27,Sugarcane Juice,Juices,124,20,34,30,35
+2026-10-27,Watermelon Juice,Juices,117,0,18,28,22
+2026-10-27,Almond Milk,Dairy Alternatives,93,30,13,65,14
+2026-10-27,Cold Coffee,Beverages,98,50,15,48,20
+2026-10-27,Protein Shake,Fitness,99,0,8,72,16
+2026-10-27,Lemon Mint,Juices,115,30,15,24,30
+2026-10-28,Orange Juice,Juices,43,20,18,42,25
+2026-10-28,Pomegranate Juice,Juices,142,0,13,58,18
+2026-10-28,Sugarcane Juice,Juices,48,0,22,30,35
+2026-10-28,Watermelon Juice,Juices,126,30,16,28,22
+2026-10-28,Almond Milk,Dairy Alternatives,110,20,9,65,14
+2026-10-28,Cold Coffee,Beverages,39,50,19,48,20
+2026-10-28,Protein Shake,Fitness,135,0,14,72,16
+2026-10-28,Lemon Mint,Juices,98,0,26,24,30
+2026-10-29,Orange Juice,Juices,74,50,21,42,25
+2026-10-29,Pomegranate Juice,Juices,97,50,15,58,18
+2026-10-29,Sugarcane Juice,Juices,35,0,27,30,35
+2026-10-29,Watermelon Juice,Juices,67,20,19,28,22
+2026-10-29,Almond Milk,Dairy Alternatives,57,0,11,65,14
+2026-10-29,Cold Coffee,Beverages,72,0,16,48,20
+2026-10-29,Protein Shake,Fitness,70,0,14,72,16
+2026-10-29,Lemon Mint,Juices,110,50,18,24,30
+2026-10-30,Orange Juice,Juices,74,30,17,42,25
+2026-10-30,Pomegranate Juice,Juices,139,20,6,58,18
+2026-10-30,Sugarcane Juice,Juices,134,20,24,30,35
+2026-10-30,Watermelon Juice,Juices,98,0,7,28,22
+2026-10-30,Almond Milk,Dairy Alternatives,130,0,16,65,14
+2026-10-30,Cold Coffee,Beverages,119,20,16,48,20
+2026-10-30,Protein Shake,Fitness,140,20,13,72,16
+2026-10-30,Lemon Mint,Juices,92,20,18,24,30
+2026-10-31,Orange Juice,Juices,82,20,25,42,25
+2026-10-31,Pomegranate Juice,Juices,95,20,11,58,18
+2026-10-31,Sugarcane Juice,Juices,121,0,29,30,35
+2026-10-31,Watermelon Juice,Juices,94,50,16,28,22
+2026-10-31,Almond Milk,Dairy Alternatives,105,0,14,65,14
+2026-10-31,Cold Coffee,Beverages,149,20,14,48,20
+2026-10-31,Protein Shake,Fitness,111,0,16,72,16
+2026-10-31,Lemon Mint,Juices,66,0,23,24,30
+2026-11-01,Orange Juice,Juices,122,0,19,42,25
+2026-11-01,Pomegranate Juice,Juices,39,0,16,58,18
+2026-11-01,Sugarcane Juice,Juices,54,30,24,30,35
+2026-11-01,Watermelon Juice,Juices,141,0,16,28,22
+2026-11-01,Almond Milk,Dairy Alternatives,146,0,16,65,14
+2026-11-01,Cold Coffee,Beverages,139,0,10,48,20
+2026-11-01,Protein Shake,Fitness,109,0,11,72,16
+2026-11-01,Lemon Mint,Juices,66,0,23,24,30
+2026-11-02,Orange Juice,Juices,48,20,19,42,25
+2026-11-02,Pomegranate Juice,Juices,83,30,7,58,18
+2026-11-02,Sugarcane Juice,Juices,52,0,27,30,35
+2026-11-02,Watermelon Juice,Juices,137,50,12,28,22
+2026-11-02,Almond Milk,Dairy Alternatives,66,0,15,65,14
+2026-11-02,Cold Coffee,Beverages,137,0,5,48,20
+2026-11-02,Protein Shake,Fitness,52,50,15,72,16
+2026-11-02,Lemon Mint,Juices,125,50,18,24,30
+2026-11-03,Orange Juice,Juices,144,20,17,42,25
+2026-11-03,Pomegranate Juice,Juices,47,30,21,58,18
+2026-11-03,Sugarcane Juice,Juices,93,0,29,30,35
+2026-11-03,Watermelon Juice,Juices,54,50,13,28,22
+2026-11-03,Almond Milk,Dairy Alternatives,109,50,15,65,14
+2026-11-03,Cold Coffee,Beverages,54,0,14,48,20
+2026-11-03,Protein Shake,Fitness,113,0,11,72,16
+2026-11-03,Lemon Mint,Juices,124,50,23,24,30
+2026-11-04,Orange Juice,Juices,93,30,18,42,25
+2026-11-04,Pomegranate Juice,Juices,140,0,6,58,18
+2026-11-04,Sugarcane Juice,Juices,116,50,30,30,35
+2026-11-04,Watermelon Juice,Juices,63,0,20,28,22
+2026-11-04,Almond Milk,Dairy Alternatives,39,30,13,65,14
+2026-11-04,Cold Coffee,Beverages,129,0,16,48,20
+2026-11-04,Protein Shake,Fitness,48,20,24,72,16
+2026-11-04,Lemon Mint,Juices,53,0,18,24,30
+2026-11-05,Orange Juice,Juices,84,20,26,42,25
+2026-11-05,Pomegranate Juice,Juices,129,0,15,58,18
+2026-11-05,Sugarcane Juice,Juices,80,0,22,30,35
+2026-11-05,Watermelon Juice,Juices,119,0,22,28,22
+2026-11-05,Almond Milk,Dairy Alternatives,35,30,19,65,14
+2026-11-05,Cold Coffee,Beverages,57,0,13,48,20
+2026-11-05,Protein Shake,Fitness,108,0,4,72,16
+2026-11-05,Lemon Mint,Juices,109,0,21,24,30
+2026-11-06,Orange Juice,Juices,133,30,24,42,25
+2026-11-06,Pomegranate Juice,Juices,52,0,6,58,18
+2026-11-06,Sugarcane Juice,Juices,88,50,20,30,35
+2026-11-06,Watermelon Juice,Juices,68,50,15,28,22
+2026-11-06,Almond Milk,Dairy Alternatives,55,0,18,65,14
+2026-11-06,Cold Coffee,Beverages,44,0,17,48,20
+2026-11-06,Protein Shake,Fitness,117,20,12,72,16
+2026-11-06,Lemon Mint,Juices,121,0,22,24,30
+2026-11-07,Orange Juice,Juices,77,0,18,42,25
+2026-11-07,Pomegranate Juice,Juices,93,30,11,58,18
+2026-11-07,Sugarcane Juice,Juices,91,20,23,30,35
+2026-11-07,Watermelon Juice,Juices,108,50,21,28,22
+2026-11-07,Almond Milk,Dairy Alternatives,90,30,5,65,14
+2026-11-07,Cold Coffee,Beverages,90,0,8,48,20
+2026-11-07,Protein Shake,Fitness,50,0,18,72,16
+2026-11-07,Lemon Mint,Juices,37,30,17,24,30
+2026-11-08,Orange Juice,Juices,38,0,22,42,25
+2026-11-08,Pomegranate Juice,Juices,143,50,14,58,18
+2026-11-08,Sugarcane Juice,Juices,78,20,19,30,35
+2026-11-08,Watermelon Juice,Juices,63,0,19,28,22
+2026-11-08,Almond Milk,Dairy Alternatives,121,30,10,65,14
+2026-11-08,Cold Coffee,Beverages,115,30,12,48,20
+2026-11-08,Protein Shake,Fitness,126,0,15,72,16
+2026-11-08,Lemon Mint,Juices,129,0,18,24,30
+2026-11-09,Orange Juice,Juices,122,30,17,42,25
+2026-11-09,Pomegranate Juice,Juices,146,0,13,58,18
+2026-11-09,Sugarcane Juice,Juices,128,20,21,30,35
+2026-11-09,Watermelon Juice,Juices,120,20,17,28,22
+2026-11-09,Almond Milk,Dairy Alternatives,60,50,11,65,14
+2026-11-09,Cold Coffee,Beverages,78,30,23,48,20
+2026-11-09,Protein Shake,Fitness,56,0,19,72,16
+2026-11-09,Lemon Mint,Juices,116,0,28,24,30
+2026-11-10,Orange Juice,Juices,91,0,22,42,25
+2026-11-10,Pomegranate Juice,Juices,111,0,13,58,18
+2026-11-10,Sugarcane Juice,Juices,88,30,22,30,35
+2026-11-10,Watermelon Juice,Juices,66,30,13,28,22
+2026-11-10,Almond Milk,Dairy Alternatives,133,50,9,65,14
+2026-11-10,Cold Coffee,Beverages,144,20,19,48,20
+2026-11-10,Protein Shake,Fitness,124,20,9,72,16
+2026-11-10,Lemon Mint,Juices,86,20,20,24,30
+2026-11-11,Orange Juice,Juices,89,30,17,42,25
+2026-11-11,Pomegranate Juice,Juices,145,0,11,58,18
+2026-11-11,Sugarcane Juice,Juices,87,0,16,30,35
+2026-11-11,Watermelon Juice,Juices,73,0,21,28,22
+2026-11-11,Almond Milk,Dairy Alternatives,73,0,10,65,14
+2026-11-11,Cold Coffee,Beverages,94,0,19,48,20
+2026-11-11,Protein Shake,Fitness,95,0,24,72,16
+2026-11-11,Lemon Mint,Juices,135,50,19,24,30
+2026-11-12,Orange Juice,Juices,54,0,15,42,25
+2026-11-12,Pomegranate Juice,Juices,148,30,15,58,18
+2026-11-12,Sugarcane Juice,Juices,131,0,26,30,35
+2026-11-12,Watermelon Juice,Juices,86,0,22,28,22
+2026-11-12,Almond Milk,Dairy Alternatives,99,0,14,65,14
+2026-11-12,Cold Coffee,Beverages,52,0,11,48,20
+2026-11-12,Protein Shake,Fitness,149,0,11,72,16
+2026-11-12,Lemon Mint,Juices,134,0,27,24,30
+2026-11-13,Orange Juice,Juices,63,0,23,42,25
+2026-11-13,Pomegranate Juice,Juices,56,50,19,58,18
+2026-11-13,Sugarcane Juice,Juices,57,0,26,30,35
+2026-11-13,Watermelon Juice,Juices,46,0,18,28,22
+2026-11-13,Almond Milk,Dairy Alternatives,49,50,4,65,14
+2026-11-13,Cold Coffee,Beverages,39,30,16,48,20
+2026-11-13,Protein Shake,Fitness,74,20,8,72,16
+2026-11-13,Lemon Mint,Juices,73,0,23,24,30
+2026-11-14,Orange Juice,Juices,73,20,16,42,25
+2026-11-14,Pomegranate Juice,Juices,72,0,16,58,18
+2026-11-14,Sugarcane Juice,Juices,56,30,26,30,35
+2026-11-14,Watermelon Juice,Juices,60,50,16,28,22
+2026-11-14,Almond Milk,Dairy Alternatives,82,0,18,65,14
+2026-11-14,Cold Coffee,Beverages,129,0,13,48,20
+2026-11-14,Protein Shake,Fitness,123,50,13,72,16
+2026-11-14,Lemon Mint,Juices,64,0,23,24,30
